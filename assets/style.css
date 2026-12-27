@@ -310,11 +310,89 @@ a {
   object-fit: cover;
 }
 
-.hero-logo {
-  width: min(210px, 100%);
-  height: auto;
+.hero-game-name {
+  margin: 0;
+  font-size: 1.9rem;
+  line-height: 1.1;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.hero-tagline {
+  margin: 0;
+  max-width: 26ch;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(200, 155, 60, 0.35);
+  color: #F3D999;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: center;
+}
+
+/* Screenshots Gallery */
+.screenshots-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.screenshot-card {
+  margin: 0;
+  background: var(--surface-white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 8px 8px 12px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.screenshot-frame {
   border-radius: 12px;
-  opacity: 0.96;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  aspect-ratio: 428 / 760;
+}
+
+.screenshot-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.screenshot-caption {
+  font-size: 0.79rem;
+  font-weight: 700;
+  color: var(--navy);
+  text-align: center;
+  line-height: 1.4;
+  padding-inline: 2px;
+}
+
+/* Release Specs Bar */
+.specs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.spec-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--navy);
 }
 
 /* Sections */
@@ -703,6 +781,20 @@ a {
   .features-grid,
   .stores-grid {
     grid-template-columns: 1fr;
+  }
+
+  .screenshots-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 12px;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .screenshot-card {
+    flex: 0 0 210px;
+    scroll-snap-align: start;
   }
 }
 

@@ -15,7 +15,7 @@
   <header class="site-header">
     <div class="container nav-bar">
       <a class="brand" href="index.html">
-        <img class="brand-icon" src="../assets/img/favicon.png" alt="Murdoku app icon" />
+        <img class="brand-icon" src="../assets/img/murdoku-icon.webp" alt="Murdoku app icon" />
         <span class="brand-text">
           <span class="brand-name">Beautiful Mind Studio</span>
           <span class="brand-sub">استودیو ذهن زیبا</span>
@@ -23,6 +23,7 @@
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a class="nav-link" href="#murdoku">Murdoku</a>
+        <a class="nav-link" href="#screenshots">Screenshots</a>
         <a class="nav-link" href="#features">Features</a>
         <a class="nav-link" href="privacy.html">Privacy Policy</a>
         <a class="nav-link" href="#contact">Contact</a>
@@ -38,20 +39,21 @@
           <span class="badge">Logic &amp; Crime Deduction Game</span>
           <h1 id="hero-title" class="font-display">Beautiful Mind Studio</h1>
           <p class="hero-lead">
-            We craft thoughtful logic puzzles and detective mysteries designed to be solved through pure
-            deduction. Our flagship title, <strong>Murdoku</strong>, delivers 320 unique no-guess cases
-            with full offline playability.
+            Beautiful Mind Studio creates thoughtful logic puzzles and detective mysteries. Our
+            flagship title, <strong>Murdoku</strong>, delivers 320 unique no-guess cases across two
+            story chapters solved step by step through pure deduction.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#murdoku">Explore Murdoku</a>
-            <a class="btn btn-outline-light" href="privacy.html">Privacy Policy</a>
+            <a class="btn btn-outline-light" href="#screenshots">View Screenshots</a>
           </div>
         </div>
         <div class="hero-visual">
           <div class="app-icon-frame">
-            <img src="../assets/img/favicon.png" alt="Official Murdoku icon" />
+            <img src="../assets/img/murdoku-icon.webp" alt="Official Murdoku icon" />
           </div>
-          <img class="hero-logo" src="../assets/img/logo_murdoku.webp" alt="Murdoku logo" />
+          <div class="hero-game-name font-display">Murdoku</div>
+          <p class="hero-tagline">No guesswork — every clue leads you straight to the culprit.</p>
         </div>
       </div>
     </section>
@@ -67,11 +69,11 @@
       </div>
       <div class="stat-card">
         <div class="stat-value">4 Tiers</div>
-        <div class="stat-label">Easy to Masterful</div>
+        <div class="stat-label">Easy to Masterful · 6×6–12×12</div>
       </div>
       <div class="stat-card">
-        <div class="stat-value">100%</div>
-        <div class="stat-label">No-Guess &amp; Offline Ready</div>
+        <div class="stat-value">v1.0.0</div>
+        <div class="stat-label">Android 8.0+</div>
       </div>
     </section>
 
@@ -115,6 +117,49 @@
       </div>
     </section>
 
+    <section id="screenshots" class="section" aria-labelledby="screenshots-title">
+      <div class="section-header">
+        <div class="section-kicker">Inside the Game</div>
+        <h2 id="screenshots-title" class="section-title font-display">Gameplay Screenshots</h2>
+        <p class="section-desc">
+          Real Android captures from the lobby, both story chapters, the evidence board, and the
+          3-star case list.
+        </p>
+      </div>
+      <div class="screenshots-grid">
+        <figure class="screenshot-card">
+          <div class="screenshot-frame">
+            <img src="../assets/img/screenshots/01_lobby.webp" alt="Murdoku home lobby and evidence board shortcut" loading="lazy" />
+          </div>
+          <figcaption class="screenshot-caption">Lobby &amp; Evidence Board</figcaption>
+        </figure>
+        <figure class="screenshot-card">
+          <div class="screenshot-frame">
+            <img src="../assets/img/screenshots/02_gameplay_ch1.webp" alt="Murdoku gameplay in Chapter 1 The Old Mansion" loading="lazy" />
+          </div>
+          <figcaption class="screenshot-caption">Ch. 1: The Old Mansion</figcaption>
+        </figure>
+        <figure class="screenshot-card">
+          <div class="screenshot-frame">
+            <img src="../assets/img/screenshots/03_gameplay_ch2.webp" alt="Murdoku gameplay in Chapter 2 The Night Train" loading="lazy" />
+          </div>
+          <figcaption class="screenshot-caption">Ch. 2: The Night Train</figcaption>
+        </figure>
+        <figure class="screenshot-card">
+          <div class="screenshot-frame">
+            <img src="../assets/img/screenshots/04_evidence_board.webp" alt="Murdoku chapter evidence board and finale" loading="lazy" />
+          </div>
+          <figcaption class="screenshot-caption">Evidence Board &amp; Finale</figcaption>
+        </figure>
+        <figure class="screenshot-card">
+          <div class="screenshot-frame">
+            <img src="../assets/img/screenshots/05_levels_stars.webp" alt="Murdoku case list and 3-star ratings" loading="lazy" />
+          </div>
+          <figcaption class="screenshot-caption">Cases &amp; 3-Star Ratings</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section id="features" class="section" aria-labelledby="features-title">
       <div class="section-header">
         <div class="section-kicker">Why Murdoku?</div>
@@ -143,10 +188,11 @@
           </p>
         </article>
         <article class="feature-card">
-          <h3>Fully Bundled Offline Experience</h3>
+          <h3>Offline Play with Smart Online Features</h3>
           <p>
-            Fonts, illustrations, and ambient music are bundled inside the app so you can solve cases
-            offline with no account required.
+            Cases, fonts, artwork, and chapter music are bundled inside the app for offline play;
+            internet connectivity is used only for optional rewarded videos, ads, and official store
+            billing.
           </p>
         </article>
       </div>
@@ -156,7 +202,12 @@
       <div class="section-header">
         <div class="section-kicker">Android Release</div>
         <h2 id="stores-title" class="section-title font-display">Coming to Official Stores</h2>
-        <p class="section-desc">Package ID: <strong>ir.murdoku.game</strong></p>
+        <div class="specs-bar" aria-label="Release specifications">
+          <span class="spec-chip">Package: <strong>ir.murdoku.game</strong></span>
+          <span class="spec-chip">Version: 1.0.0</span>
+          <span class="spec-chip">Android 8.0+</span>
+          <span class="spec-chip">6×6–12×12 Grids</span>
+        </div>
       </div>
       <div class="stores-grid">
         <div class="store-card">
